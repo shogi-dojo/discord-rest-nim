@@ -1,6 +1,6 @@
-# Ruby 4.0.7 loopback proof for the real async HTTP transport. No provider
+# Ruby 4.0.10 loopback proof for the real async HTTP transport. No provider
 # credentials or network calls are used.
-abort "Ruby 4.0.7 required, got #{RUBY_VERSION}" unless RUBY_VERSION == '4.0.7'
+abort "Ruby 4.0.10 required, got #{RUBY_VERSION}" unless RUBY_VERSION == '4.0.10'
 
 require 'json'
 require 'openssl'

@@ -32,7 +32,7 @@ Nim standard library. HTTPS and signature verification use OpenSSL 3.
 nimble test
 ```
 
-The `nimble test` task runs the Nim unit suites and the Ruby 4.0.7 loopback
+The `nimble test` task runs the Nim unit suites and the Ruby 4.0.10 loopback
 contract fixture, including connection reuse, the four-connection cap, peer
 disconnects, a lost response after an accepted POST, and an untrusted TLS peer.
 
